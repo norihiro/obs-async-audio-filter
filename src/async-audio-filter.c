@@ -44,7 +44,7 @@ struct source_s
 static const char *get_name(void *type_data)
 {
 	UNUSED_PARAMETER(type_data);
-	return obs_module_text("Asynchronous Audio Filter");
+	return obs_module_text("Module.Name");
 }
 
 static obs_properties_t *get_properties(void *data)
@@ -52,8 +52,8 @@ static obs_properties_t *get_properties(void *data)
 	UNUSED_PARAMETER(data);
 	obs_properties_t *props = obs_properties_create();
 
-	obs_properties_add_bool(props, "use_obs_time", obs_module_text("Use OBS time instead of source time"));
-	obs_properties_add_int(props, "verbosity", obs_module_text("Verbosity"), 0, 2, 1);
+	obs_properties_add_bool(props, "use_obs_time", obs_module_text("Prop.UseOBSTime"));
+	obs_properties_add_int(props, "verbosity", obs_module_text("Prop.Verbosity"), 0, 2, 1);
 
 	return props;
 }
